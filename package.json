@@ -12,7 +12,7 @@
     "node": ">=24.0.0"
   },
   "scripts": {
-    "check": "node --check src/core/index.js && node --check src/mcp/server.js && node --check src/cli/index.js && node --check bin/nexus-context.js && node --check bin/nexus-context-mcp.js",
+    "check": "node --check src/core/index.js && node --check src/core/db.js && node --check src/core/evidence.js && node --check src/core/memory.js && node --check src/core/metrics.js && node --check src/core/security.js && node --check src/core/tokenizer.js && node --check src/mcp/server.js && node --check src/cli/index.js && node --check bin/nexus-context.js && node --check bin/nexus-context-mcp.js && node --check benchmarks/run-benchmark.js && node --check benchmarks/validate-report.js",
     "test": "node --test tests/*.test.js",
     "test:core": "node --test tests/core.test.js",
     "test:mcp": "node --test tests/mcp-cli.test.js",
